@@ -1,0 +1,124 @@
+# ==============================================================================
+# MEDOID BAND 2 - GEHIRN-KONFIGURATION (ALLE STELLSCHRAUBEN AUF EINEN BLICK)
+# ==============================================================================
+# Willkommen in der Schaltzentrale von Medoids Gehirn!
+# Du musst nichts neu kompilieren: Aendere einfach eine Zahl, speichere die
+# Datei und starte Medoid neu — sofort verhaelt er sich anders.
+#
+# DIE 6 BOTENSTOFFE IM GEHIRN (WIE BEI MENSCH & TIER):
+#   [DOPAMIN]      = "Super, das hat geklappt!" -> Belohnung, Motivation & Energie
+#   [CORTISOL]     = "Aua, Gefahr!" -> Schmerz-Alarm, Vorsicht & Fehler-Sperre
+#   [NORADRENALIN] = "Aufpassen, was Neues!" -> Wachheit, Neugier & Ehrgeiz
+#   [SEROTONIN]    = "Alles ruhig." -> Gelassenheit, Angst-Abbau & Zufriedenheit
+#   [ADENOSIN]     = "Ich brauche kurz Luft." -> Muedigkeit & Erholungspausen
+#   [GABA]         = "Nicht zappeln!" -> Innere Bremse gegen Hektik
+# ==============================================================================
+
+# ------------------------------------------------------------------------------
+# 1. NERVENZELLEN-GRUNDLAGE (NCA = Zellularer Automat)
+# ------------------------------------------------------------------------------
+[nca]
+breite = 32                 # Breite eines Nervenzell-Feldes (32 x 32 = 1.024 Zellen, binokular 2x 32x32)
+hoehe = 32                  # Hoehe eines Nervenzell-Feldes
+theta_akut = 1              # Ab welcher Reizstaerke eine Nervenzelle "feuert" (1 = sehr sensibel)
+impuls_teiler = 10          # Wie stark Lob (+24) und Tadel (-24) die Zellen beeinflussen
+
+# ------------------------------------------------------------------------------
+# 2. HIPPOCAMPUS (Langzeitgedaechtnis & Vorausschau)
+#    Hier speichert Medoid alles, was er erlebt hat (bis zu 28.657 Situationen).
+# ------------------------------------------------------------------------------
+[hippocampus]
+max_dist_kammer = 52        # Wie aehnlich eine Situation sein muss, damit er sich erinnert (groesser = erinnerungsfreudiger)
+max_dist_global = 28        # Strengere Aehnlichkeit, wenn er Wissen aus anderen Raeumen uebertraegt
+max_dist_verbrannt = 3      # Sicherheitsabstand um Situationen, in denen er schon oft gestorben ist
+move_schutz_hits = 4        # [DOPAMIN] Ab 4 Erfolgen wird ein guter Trick gegen Ueberschreiben geschuetzt
+duplikat_radius = 44        # Ab wie viel Unterschied ein Erlebnis als neuer Eintrag gespeichert wird
+fovea_transfer_dist = 24    # Wie genau er auf den Boden/Abgrund direkt vor seinen Fuessen achtet
+fovea_sperr_fails = 13      # [CORTISOL] Nach 13 Fehlern an derselben Stelle wird diese Aktion dort dauerhaft gesperrt
+zukunft_horizont_takte = 1024 # Wie weit er bei Ketten-Erinnerungen nach vorne denkt (30 Takte = 1 Sekunde)
+max_muster = 28657          # Maximale Anzahl gespeicherter Erinnerungen (danach wird Unwichtiges aufgeraeumt)
+
+# ------------------------------------------------------------------------------
+# 3. SINNE & THALAMUS (Wahrnehmung: Was ist gut, was ist gefaehrlich?)
+# ------------------------------------------------------------------------------
+[thalamus]
+unheil_schwelle = 3         # [CORTISOL] Nach 3 Schmerz-Erlebnissen merkt er sich ein Objekt als "Gefaehrlich (Rot)"
+segen_schwelle = 5          # [DOPAMIN] Nach 5 Erfolgen merkt er sich ein Objekt als "Gut / Belohnung (Gold)"
+kontakt_radius = 6          # Wie weit rechts neben Mario nach Beruehrungen (Pilz/Gegner) geschaut wird
+nur_bewegte_unheil = true   # true = Harmlose Buesche & Wolken werden nicht aus Versehen als Gegner verdächtigt
+entwarnung_takte = 34       # [SEROTONIN] Nach ~1,1 Sekunden ohne Gefahr baut sich seine Angst wieder ab
+erleichterung_faktor = 3    # [DOPAMIN] Wie stark er sich freut, wenn er ein Hindernis endlich ueberwunden hat (1..4)
+
+# ------------------------------------------------------------------------------
+# 4. BASALGANGLIEN (Bewertung & Belohnungszentrum)
+#    Hier entscheidet das Gehirn, ob eine Aktion ein Erfolg oder ein Fehler war.
+# ------------------------------------------------------------------------------
+[basalganglien]
+rueckblick_takte = 89       # Wie weit er vor einem Tod oder Erfolg zurueckblickt (~3 Sek.), um den Ausloeser zu finden
+stillstand_limit_takte = 24 # [NORADRENALIN] Nach ~0,8 Sek. auf der Stelle stehen wird er ungeduldig und probiert Neues
+erfolg_dx_min = 16          # Mindestens 16 Pixel Vorwaertsbewegung noetig, damit ein Sprung als Erfolg zaehlt
+lob_impuls = 24             # [DOPAMIN] Staerke der Belohnung bei Erfolg
+tadel_impuls = -24          # [CORTISOL] Staerke des Tadels bei Tod oder Fehler
+lauf_impuls = 0             # [SEROTONIN] Grundstimmung beim normalen Laufen
+
+# ------------------------------------------------------------------------------
+# 5. LOB-SCHALTER (Wofuer soll Medoid belohnt werden?)
+# ------------------------------------------------------------------------------
+[lob]
+lob_landung = true          # [DOPAMIN] Belohnung, wenn er sicher ueber ein Hindernis gesprungen ist
+lob_punkte = true           # [DOPAMIN] Belohnung fuer Punkte (z. B. wenn er auf einen Gegner springt)
+lob_muenzen = true          # [DOPAMIN] Belohnung fuer eingesammelte Muenzen
+lob_powerup = true          # [DOPAMIN] Belohnung fuer Pilze und Feuerblumen
+lob_ziel = true             # [DOPAMIN] Grosse Belohnung beim Erreichen der Zielflagge
+lob_kausal_ausloeser = true # [DOPAMIN] Belohnung fuer das Anspringen von Fragezeichen-Bloecken
+
+# ------------------------------------------------------------------------------
+# 6. MOTORIK (Muskelsteuerung & Reaktionstempo)
+# ------------------------------------------------------------------------------
+[motorik]
+sprung_halte_normal = 12    # Wie viele Takte (12 = 0,4 Sek.) er fuer einen normalen Sprung die Taste haelt
+sprung_halte_weit = 18      # Wie viele Takte (18 = 0,6 Sek.) er fuer einen weiten/hohen Sprung die Taste haelt
+schau_pause_takte = 2       # Kurze Orientierung nach der Landung
+respawn_pause_takte = 12    # Kurzes Durchatmen nach einem Neustart (12 Takte = 0,4 Sek.)
+gedanken_max_alter = 8      # Wie lange ein aktueller Gedanke im Kurzzeitgedaechtnis frisch bleibt
+
+# ------------------------------------------------------------------------------
+# 7. ENERGIE, NEUGIER & CHARAKTER
+#    Hier stellst du ein, wie mutig, ausdauernd oder ruhig Medoid spielt!
+# ------------------------------------------------------------------------------
+[energie]
+energie_pause_start = 20    # [ADENOSIN] Sinkt seine Energie unter 25%, legt er eine kurze Atempause ein
+energie_pause_ende = 90     # [ADENOSIN] Bei 90% Energie laeuft er wieder los
+energie_erholung_takt = 15  # [ADENOSIN] Wie schnell sich seine Energie in der Pause erholt
+energie_lauf_schub = 38     # [DOPAMIN] Energie-Gewinn beim fluessigen Laufen am Boden (belohnt Laufen!)
+energie_sprung_kosten = 32  # [ADENOSIN] Energie-Verbrauch beim Springen (verhindert sinnloses Dauerhuepfen!)
+energie_lob_schub = 15      # [DOPAMIN] Extra-Energie bei jedem Erfolg
+energie_tadel_abzug = 17    # [CORTISOL] Energie-Verlust bei Fehlern
+neugier_teiler = 24         # [NORADRENALIN] Neugier-Regler: KLEINER (z. B. 14) = sehr experimentierfreudig, GROESSER (z. B. 28) = zielstrebiger
+wut_verstaerkung = 3        # [NORADRENALIN] Kampfgeist bei Blockaden: 0 = sanft, 2 = bissig, 3 = voller Ehrgeiz
+wut_abbau_schritt = 1       # [SEROTONIN] Wie schnell sich der Ehrgeiz wieder beruhigt, sobald es weitergeht
+gaba_daempfung = 2          # [GABA] Innere Ruhe: 0 = wild/zappelig, 2 = ausgeglichen, 4 = sehr ruhig
+
+# ------------------------------------------------------------------------------
+# 8. SPEZIALISTEN-KLONE & EVOLUTION
+#    Medoid bildet eigene Mini-Experten (Klone) fuer Rohre, Gegner, Spruenge usw.
+# ------------------------------------------------------------------------------
+[vermehrung]
+max_klone = 128             # Maximale Anzahl an Experten-Raeumen (intern bis 32 aktive Kontext-Klone)
+klon_distanz = 28           # Wie neu eine Umgebung sein muss, damit ein neuer Spezialist geboren wird
+klon_neugier_min = 4        # [NORADRENALIN] Mindest-Neugier (1..7), damit neue Spezialisten entstehen
+klon_kopplung = true        # true = Alle Gehirn-Areale arbeiten mit demselben aktiven Experten zusammen
+klon_echo_bonus = 4         # Bonus fuer Erinnerungen des gerade aktiven Experten
+aktive_klone_max = 17       # Wie viele passende Experten gleichzeitig mitberaten duerfen
+klon_saettigung_teiler = 28 # Abwechslungs-Regler: verhindert, dass ein einzelner Klon alles an sich reisst
+klon_mutation_takte = 450   # [EVOLUTION] Nach wie vielen erfolglosen Takten ein Klon seine Strategie anpasst
+klon_mutation_streuung = 8  # [EVOLUTION] Wie stark sich die Botenstoffe bei einer Mutation aendern
+botenstoff_min = 25         # [EVOLUTION] Niedrigster erlaubter Botenstoff-Wert eines Klons
+botenstoff_max = 185        # [EVOLUTION] Hoechster erlaubter Botenstoff-Wert eines Klons
+
+# ------------------------------------------------------------------------------
+# 9. SPIELGESCHWINDIGKEIT (Fuer schnelles Training vs. Live-Zuschauen)
+# ------------------------------------------------------------------------------
+[welt]
+speed_faktor = 1            # 1 = normale 30-Hz-Geschwindigkeit, 4 = 4x schneller, 0 = Turbo ohne Bremse
+gui_render_jeden = 1        # 1 = jedes Bild zeichnen, 4 = nur jedes 4. Bild zeichnen (spart CPU beim Turbo-Training)

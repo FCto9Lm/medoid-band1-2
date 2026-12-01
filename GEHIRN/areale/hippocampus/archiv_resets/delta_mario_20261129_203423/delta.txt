@@ -1,0 +1,86 @@
+portal-durchgang -> M01
+portal-durchgang -> M06
+portal-durchgang -> M05
+portal-durchgang -> M11
+portal-durchgang -> M09
+cause -> M15
+portal-durchgang -> M01
+flow-lauf -> M01
+chain [SPRINT+SPRUNG->LAUF->SPRUNG] -> M04
+cause -> M09
+chain [SPRINT+SPRUNG->LAUF->SPRUNG] -> M04
+cause -> M09
+flow-lauf -> M01
+portal-durchgang -> M15
+portal-durchgang -> M15
+portal-durchgang -> M09
+portal-durchgang -> M15
+portal-durchgang -> M11
+portal-durchgang -> M15
+portal-durchgang -> M01
+portal-durchgang -> M15
+ueberwunden[@portal | M03 -> M09 -> M01 -> M15] -> M03
+chain [SPRINT+SPRUNG->LAUF+SPRUNG] -> M05
+cause -> M15
+chain [SPRINT+SPRUNG->LAUF+SPRUNG] -> M05
+ueberwunden[@portal | M15 -> M01 -> M05 -> M15] -> M15
+chain [SPRINT+SPRUNG->LAUF+SPRUNG] -> M05
+cause -> M05
+portal-durchgang -> M15
+portal-durchgang -> M01
+chain [SPRINT+SPRUNG->LAUF] -> M01
+cause -> M15
+chain [SPRINT+SPRUNG->SPRINT+SPRUNG] -> M15
+cause -> M15
+portal-durchgang -> M15
+portal-durchgang -> M16
+portal-durchgang -> M01
+portal-durchgang -> M15
+portal-durchgang -> M01
+portal-durchgang -> M15
+portal-durchgang -> M15
+portal-durchgang -> M09
+chain [SPRINT+SPRUNG->SPRINT+SPRUNG] -> M15
+cause -> M00
+portal-durchgang -> M15
+portal-durchgang -> M05
+chain [SPRINT+SPRUNG->SPRUNG] -> M04
+cause -> M15
+portal-durchgang -> M05
+portal-durchgang -> M15
+portal-durchgang -> M05
+portal-durchgang -> M15
+portal-durchgang -> M15
+chain [SPRINT+SPRUNG->SPRINT] -> M11
+ueberwunden[@portal | M01 -> M09 -> M01 -> M15] -> M01
+portal-durchgang -> M15
+chain [SPRINT+SPRUNG->SPRINT] -> M11
+cause -> M15
+chain [SPRINT+SPRUNG->SPRINT] -> M11
+cause -> M15
+chain [STOP->LAUF] -> M01
+cause -> M15
+chain [SPRINT+SPRUNG->LAUF] -> M01
+cause -> M01
+chain [SPRINT+SPRUNG->LAUF+SPRUNG] -> M05
+cause -> M00
+chain [STOP->LAUF] -> M01
+cause -> M15
+portal-durchgang -> M15
+portal-durchgang -> M05
+portal-durchgang -> M05
+portal-durchgang -> M01
+portal-durchgang -> M09
+portal-durchgang -> M0D
+portal-durchgang -> M04
+ueberwunden[@portal | M09 -> M01 -> M05 -> M09] -> M09
+chain [LAUF+SPRUNG->STOP] -> M00
+cause -> M15
+chain [LAUF+SPRUNG->STOP] -> M00
+ueberwunden[@portal | M01 -> M05 -> M01 -> M15] -> M01
+chain [SPRINT+SPRUNG->SPRUNG] -> M04
+cause -> M05
+chain [SPANNUNG->LAUF] -> M01
+cause -> M05
+chain [SPRINT+SPRUNG->SPANNUNG] -> M10
+cause -> M15

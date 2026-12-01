@@ -1,0 +1,172 @@
+[
+  {
+    "woerter": {
+      "ask": {
+        "kolumne": 3,
+        "code": 0,
+        "evidence": -2
+      },
+      "danger": {
+        "kolumne": 0,
+        "code": 0,
+        "evidence": -4
+      },
+      "watch": {
+        "kolumne": 2,
+        "code": 0,
+        "evidence": -6
+      },
+      "still": {
+        "kolumne": 1,
+        "code": 0,
+        "evidence": -26
+      },
+      "stop": {
+        "kolumne": 2,
+        "code": 0,
+        "evidence": -34
+      },
+      "drive": {
+        "kolumne": 3,
+        "code": 0,
+        "evidence": -34
+      },
+      "fast": {
+        "kolumne": 2,
+        "code": 0,
+        "evidence": -14
+      },
+      "alarm": {
+        "kolumne": 1,
+        "code": 0,
+        "evidence": -4
+      },
+      "near": {
+        "kolumne": 0,
+        "code": 0,
+        "evidence": -34
+      },
+      "act": {
+        "kolumne": 3,
+        "code": 0,
+        "evidence": -34
+      },
+      "alert": {
+        "kolumne": 0,
+        "code": 0,
+        "evidence": -34
+      },
+      "slow": {
+        "kolumne": 2,
+        "code": 0,
+        "evidence": -12
+      },
+      "look": {
+        "kolumne": 0,
+        "code": 0,
+        "evidence": -20
+      },
+      "focus": {
+        "kolumne": 0,
+        "code": 0,
+        "evidence": -22
+      },
+      "listen": {
+        "kolumne": 1,
+        "code": 0,
+        "evidence": -34
+      },
+      "notice": {
+        "kolumne": 1,
+        "code": 0,
+        "evidence": -34
+      },
+      "wait": {
+        "kolumne": 2,
+        "code": 0,
+        "evidence": -14
+      },
+      "check": {
+        "kolumne": 2,
+        "code": 0,
+        "evidence": -2
+      },
+      "move": {
+        "kolumne": 2,
+        "code": 0,
+        "evidence": -14
+      },
+      "quiet": {
+        "kolumne": 1,
+        "code": 0,
+        "evidence": -24
+      },
+      "block": {
+        "kolumne": 2,
+        "code": 0,
+        "evidence": -34
+      }
+    },
+    "ketten": {
+      "STOP->LAUF": {
+        "anker_tag": "alert-still-stop-ask",
+        "kolumnen_codes": [
+          3,
+          1,
+          0,
+          2
+        ],
+        "evidence": 3,
+        "erfolge": 1
+      }
+    }
+  },
+  {
+    "woerter": {
+      "alert": {
+        "kolumne": 0,
+        "code": 0,
+        "evidence": -2
+      },
+      "still": {
+        "kolumne": 1,
+        "code": 0,
+        "evidence": -6
+      },
+      "drive": {
+        "kolumne": 3,
+        "code": 0,
+        "evidence": -6
+      },
+      "look": {
+        "kolumne": 0,
+        "code": 0,
+        "evidence": -2
+      },
+      "near": {
+        "kolumne": 0,
+        "code": 0,
+        "evidence": -2
+      },
+      "wait": {
+        "kolumne": 2,
+        "code": 0,
+        "evidence": -4
+      },
+      "watch": {
+        "kolumne": 2,
+        "code": 0,
+        "evidence": -2
+      }
+    },
+    "ketten": {}
+  },
+  {
+    "woerter": {},
+    "ketten": {}
+  },
+  {
+    "woerter": {},
+    "ketten": {}
+  }
+]

@@ -1,0 +1,6 @@
+cause -> M08
+near-notice-block-act [M08 -> M10 -> M01] -> M01
+focus-notice-slow-act [M01] -> M01
+hurt danger -> M05 -> M09 -> M01
+focus-notice-stop-drive [M01] -> M01
+near-notice-block-drive [M01 -> M09] -> M01

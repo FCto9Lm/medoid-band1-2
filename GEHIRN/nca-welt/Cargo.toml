@@ -1,0 +1,9 @@
+[package]
+name = "nca-welt"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+nca-core = { path = "../nca-core" }
+areale = { path = "../areale" }

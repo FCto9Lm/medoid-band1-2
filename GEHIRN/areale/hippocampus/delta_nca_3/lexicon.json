@@ -1,0 +1,100 @@
+{
+  "woerter": {
+    "still": {
+      "kolumne": 1,
+      "code": 0,
+      "evidence": -34
+    },
+    "ask": {
+      "kolumne": 3,
+      "code": 0,
+      "evidence": -8
+    },
+    "act": {
+      "kolumne": 3,
+      "code": 0,
+      "evidence": -34
+    },
+    "fast": {
+      "kolumne": 2,
+      "code": 0,
+      "evidence": -34
+    },
+    "look": {
+      "kolumne": 0,
+      "code": 0,
+      "evidence": -34
+    },
+    "drive": {
+      "kolumne": 3,
+      "code": 0,
+      "evidence": -34
+    },
+    "noise": {
+      "kolumne": 1,
+      "code": 0,
+      "evidence": -1
+    },
+    "risk": {
+      "kolumne": 0,
+      "code": 0,
+      "evidence": -1
+    },
+    "danger": {
+      "kolumne": 0,
+      "code": 0,
+      "evidence": -6
+    },
+    "focus": {
+      "kolumne": 0,
+      "code": 0,
+      "evidence": -34
+    },
+    "alarm": {
+      "kolumne": 1,
+      "code": 0,
+      "evidence": -6
+    },
+    "curiosity": {
+      "kolumne": 3,
+      "code": 0,
+      "evidence": -5
+    },
+    "move": {
+      "kolumne": 2,
+      "code": 0,
+      "evidence": -34
+    },
+    "clear": {
+      "kolumne": 0,
+      "code": 0,
+      "evidence": 1
+    },
+    "block": {
+      "kolumne": 2,
+      "code": 0,
+      "evidence": -5
+    },
+    "stop": {
+      "kolumne": 2,
+      "code": 0,
+      "evidence": -6
+    },
+    "warning": {
+      "kolumne": 3,
+      "code": 0,
+      "evidence": -1
+    },
+    "notice": {
+      "kolumne": 1,
+      "code": 0,
+      "evidence": 0
+    },
+    "quiet": {
+      "kolumne": 1,
+      "code": 0,
+      "evidence": -34
+    }
+  },
+  "ketten": {}
+}

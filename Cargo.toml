@@ -1,0 +1,17 @@
+[workspace]
+resolver = "2"
+members = [
+    "GEHIRN",
+    "GEHIRN/nca-core",
+    "GEHIRN/areale",
+    "GEHIRN/nca-welt",
+]
+
+[workspace.package]
+version = "0.2.0"
+edition = "2024"
+rust-version = "1.88"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1

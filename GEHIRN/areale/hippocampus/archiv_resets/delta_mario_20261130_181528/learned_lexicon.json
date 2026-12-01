@@ -1,0 +1,586 @@
+{
+  "woerter": {
+    "alarm": {
+      "kolumne": 1,
+      "code": 0,
+      "evidence": -34
+    },
+    "act": {
+      "kolumne": 3,
+      "code": 0,
+      "evidence": -34
+    },
+    "ask": {
+      "kolumne": 3,
+      "code": 0,
+      "evidence": 32
+    },
+    "warning": {
+      "kolumne": 3,
+      "code": 0,
+      "evidence": -8
+    },
+    "look": {
+      "kolumne": 0,
+      "code": 0,
+      "evidence": -34
+    },
+    "noise": {
+      "kolumne": 1,
+      "code": 0,
+      "evidence": -34
+    },
+    "check": {
+      "kolumne": 2,
+      "code": 0,
+      "evidence": -9
+    },
+    "risk": {
+      "kolumne": 0,
+      "code": 0,
+      "evidence": -34
+    },
+    "move": {
+      "kolumne": 2,
+      "code": 0,
+      "evidence": 8
+    },
+    "listen": {
+      "kolumne": 1,
+      "code": 0,
+      "evidence": -34
+    },
+    "slow": {
+      "kolumne": 2,
+      "code": 0,
+      "evidence": -32
+    },
+    "near": {
+      "kolumne": 0,
+      "code": 0,
+      "evidence": -32
+    },
+    "alert": {
+      "kolumne": 0,
+      "code": 0,
+      "evidence": 14
+    },
+    "still": {
+      "kolumne": 1,
+      "code": 0,
+      "evidence": -34
+    },
+    "tone": {
+      "kolumne": 1,
+      "code": 0,
+      "evidence": 34
+    },
+    "wait": {
+      "kolumne": 2,
+      "code": 0,
+      "evidence": -34
+    },
+    "block": {
+      "kolumne": 2,
+      "code": 0,
+      "evidence": -33
+    },
+    "careful": {
+      "kolumne": 3,
+      "code": 0,
+      "evidence": -6
+    },
+    "focus": {
+      "kolumne": 0,
+      "code": 0,
+      "evidence": -34
+    },
+    "quiet": {
+      "kolumne": 1,
+      "code": 0,
+      "evidence": -34
+    },
+    "notice": {
+      "kolumne": 1,
+      "code": 0,
+      "evidence": -14
+    },
+    "signal": {
+      "kolumne": 1,
+      "code": 0,
+      "evidence": 34
+    },
+    "fast": {
+      "kolumne": 2,
+      "code": 0,
+      "evidence": 33
+    },
+    "stop": {
+      "kolumne": 2,
+      "code": 0,
+      "evidence": -34
+    },
+    "drive": {
+      "kolumne": 3,
+      "code": 0,
+      "evidence": -7
+    },
+    "watch": {
+      "kolumne": 2,
+      "code": 0,
+      "evidence": -9
+    },
+    "danger": {
+      "kolumne": 0,
+      "code": 0,
+      "evidence": -34
+    },
+    "curiosity": {
+      "kolumne": 3,
+      "code": 0,
+      "evidence": -8
+    }
+  },
+  "ketten": {
+    "ZURUECK+SPRUNG->SPANNUNG->STOP": {
+      "anker_tag": "alert-signal-fast-drive",
+      "kolumnen_codes": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "evidence": 16,
+      "erfolge": 8
+    },
+    "ZURUECK+SPRUNG->SPANNUNG": {
+      "anker_tag": "near-tone-block-drive",
+      "kolumnen_codes": [
+        3,
+        3,
+        0,
+        3
+      ],
+      "evidence": 1,
+      "erfolge": 2
+    },
+    "SPRINT+SPRUNG->SPANNUNG->SPRINT+ZURUECK": {
+      "anker_tag": "alert-notice-fast-ask",
+      "kolumnen_codes": [
+        3,
+        2,
+        3,
+        2
+      ],
+      "evidence": 18,
+      "erfolge": 14
+    },
+    "SPRINT+SPRUNG->DUCKEN->SPRINT": {
+      "anker_tag": "near-notice-fast-drive",
+      "kolumnen_codes": [
+        3,
+        2,
+        3,
+        3
+      ],
+      "evidence": 11,
+      "erfolge": 6
+    },
+    "SPRINT+ZURUECK": {
+      "anker_tag": "alert-signal-fast-drive",
+      "kolumnen_codes": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "evidence": 6,
+      "erfolge": 5
+    },
+    "SPRINT+SPRUNG->STOP->SPRINT": {
+      "anker_tag": "near-notice-fast-act",
+      "kolumnen_codes": [
+        3,
+        2,
+        3,
+        3
+      ],
+      "evidence": 20,
+      "erfolge": 5
+    },
+    "ZURUECK": {
+      "anker_tag": "alert-notice-fast-ask",
+      "kolumnen_codes": [
+        3,
+        2,
+        3,
+        2
+      ],
+      "evidence": 9,
+      "erfolge": 1
+    },
+    "SPRINT+SPRUNG->STOP": {
+      "anker_tag": "near-notice-block-drive",
+      "kolumnen_codes": [
+        3,
+        2,
+        0,
+        3
+      ],
+      "evidence": -16,
+      "erfolge": 10
+    },
+    "STOP": {
+      "anker_tag": "alert-still-wait-drive",
+      "kolumnen_codes": [
+        3,
+        1,
+        1,
+        3
+      ],
+      "evidence": -1,
+      "erfolge": 5
+    },
+    "LAUF->SPRINT": {
+      "anker_tag": "near-notice-move-drive",
+      "kolumnen_codes": [
+        3,
+        2,
+        3,
+        3
+      ],
+      "evidence": 0,
+      "erfolge": 3
+    },
+    "SPRINT+SPRUNG->SPRINT+SPRUNG->LAUF": {
+      "anker_tag": "alert-still-move-drive",
+      "kolumnen_codes": [
+        3,
+        1,
+        3,
+        3
+      ],
+      "evidence": 4,
+      "erfolge": 5
+    },
+    "SPANNUNG->ZURUECK->STOP": {
+      "anker_tag": "look-still-block-act",
+      "kolumnen_codes": [
+        2,
+        1,
+        0,
+        3
+      ],
+      "evidence": 18,
+      "erfolge": 8
+    },
+    "SPRINT+SPRUNG->DUCKEN->STOP": {
+      "anker_tag": "near-tone-move-ask",
+      "kolumnen_codes": [
+        3,
+        3,
+        3,
+        2
+      ],
+      "evidence": 16,
+      "erfolge": 4
+    },
+    "DUCKEN->ZURUECK": {
+      "anker_tag": "near-notice-fast-drive",
+      "kolumnen_codes": [
+        3,
+        2,
+        3,
+        3
+      ],
+      "evidence": -2,
+      "erfolge": 2
+    },
+    "SPRINT+SPRUNG->SPRUNG": {
+      "anker_tag": "alert-tone-fast-ask",
+      "kolumnen_codes": [
+        3,
+        3,
+        3,
+        2
+      ],
+      "evidence": 30,
+      "erfolge": 1
+    },
+    "ZURUECK+SPRUNG": {
+      "anker_tag": "alert-notice-fast-drive",
+      "kolumnen_codes": [
+        3,
+        2,
+        3,
+        3
+      ],
+      "evidence": 11,
+      "erfolge": 6
+    },
+    "DUCKEN->SPRINT+ZURUECK": {
+      "anker_tag": "alert-listen-block-drive",
+      "kolumnen_codes": [
+        3,
+        2,
+        0,
+        3
+      ],
+      "evidence": 0,
+      "erfolge": 5
+    },
+    "SPRINT+SPRUNG->SPANNUNG->LAUF+SPRUNG": {
+      "anker_tag": "alert-notice-fast-drive",
+      "kolumnen_codes": [
+        3,
+        2,
+        3,
+        3
+      ],
+      "evidence": 34,
+      "erfolge": 16
+    },
+    "SPRINT+SPRUNG->SPRINT": {
+      "anker_tag": "near-still-block-drive",
+      "kolumnen_codes": [
+        3,
+        1,
+        0,
+        3
+      ],
+      "evidence": -34,
+      "erfolge": 12
+    },
+    "SPRINT+SPRUNG->SPANNUNG->ZURUECK": {
+      "anker_tag": "alert-still-fast-ask",
+      "kolumnen_codes": [
+        3,
+        1,
+        3,
+        2
+      ],
+      "evidence": -2,
+      "erfolge": 10
+    },
+    "LAUF+SPRUNG": {
+      "anker_tag": "alert-tone-move-ask",
+      "kolumnen_codes": [
+        3,
+        3,
+        3,
+        2
+      ],
+      "evidence": 4,
+      "erfolge": 2
+    },
+    "SPRINT+SPRUNG->DUCKEN->SPANNUNG": {
+      "anker_tag": "near-notice-fast-act",
+      "kolumnen_codes": [
+        3,
+        2,
+        3,
+        3
+      ],
+      "evidence": 7,
+      "erfolge": 16
+    },
+    "SPRINT+SPRUNG->SPANNUNG->SPRINT+SPRUNG": {
+      "anker_tag": "alert-notice-fast-ask",
+      "kolumnen_codes": [
+        3,
+        2,
+        3,
+        2
+      ],
+      "evidence": 34,
+      "erfolge": 27
+    },
+    "SPRINT+SPRUNG->SPANNUNG->STOP": {
+      "anker_tag": "near-still-block-act",
+      "kolumnen_codes": [
+        3,
+        1,
+        0,
+        3
+      ],
+      "evidence": -1,
+      "erfolge": 13
+    },
+    "SPRINT+SPRUNG->DUCKEN": {
+      "anker_tag": "alert-signal-fast-drive",
+      "kolumnen_codes": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "evidence": 26,
+      "erfolge": 4
+    },
+    "SPRINT+SPRUNG->SPANNUNG": {
+      "anker_tag": "alert-notice-stop-drive",
+      "kolumnen_codes": [
+        3,
+        2,
+        0,
+        3
+      ],
+      "evidence": 13,
+      "erfolge": 4
+    },
+    "SPRUNG": {
+      "anker_tag": "alert-signal-fast-drive",
+      "kolumnen_codes": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "evidence": 2,
+      "erfolge": 1
+    },
+    "SPRUNG->LAUF": {
+      "anker_tag": "alert-tone-block-drive",
+      "kolumnen_codes": [
+        3,
+        3,
+        0,
+        3
+      ],
+      "evidence": -1,
+      "erfolge": 1
+    },
+    "SPRINT+SPRUNG->LAUF+SPRUNG": {
+      "anker_tag": "alert-signal-fast-ask",
+      "kolumnen_codes": [
+        3,
+        3,
+        3,
+        2
+      ],
+      "evidence": 34,
+      "erfolge": 19
+    },
+    "LAUF->SPANNUNG->STOP": {
+      "anker_tag": "near-tone-fast-drive",
+      "kolumnen_codes": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "evidence": 4,
+      "erfolge": 4
+    },
+    "SPRINT+SPRUNG->LAUF->LAUF+SPRUNG": {
+      "anker_tag": "alert-listen-fast-act",
+      "kolumnen_codes": [
+        3,
+        2,
+        3,
+        3
+      ],
+      "evidence": 2,
+      "erfolge": 5
+    },
+    "SPANNUNG": {
+      "anker_tag": "near-listen-block-drive",
+      "kolumnen_codes": [
+        3,
+        2,
+        0,
+        3
+      ],
+      "evidence": -3,
+      "erfolge": 2
+    },
+    "DUCKEN->SPANNUNG->STOP": {
+      "anker_tag": "alert-listen-move-ask",
+      "kolumnen_codes": [
+        3,
+        2,
+        3,
+        2
+      ],
+      "evidence": 1,
+      "erfolge": 2
+    },
+    "LAUF": {
+      "anker_tag": "alert-tone-stop-drive",
+      "kolumnen_codes": [
+        3,
+        3,
+        0,
+        3
+      ],
+      "evidence": -1,
+      "erfolge": 1
+    },
+    "DUCKEN->SPANNUNG": {
+      "anker_tag": "alert-still-block-drive",
+      "kolumnen_codes": [
+        3,
+        1,
+        0,
+        3
+      ],
+      "evidence": -4,
+      "erfolge": 4
+    },
+    "SPRINT+SPRUNG->LAUF": {
+      "anker_tag": "alert-notice-fast-ask",
+      "kolumnen_codes": [
+        3,
+        2,
+        3,
+        2
+      ],
+      "evidence": 17,
+      "erfolge": 9
+    },
+    "ZURUECK->SPANNUNG": {
+      "anker_tag": "danger-listen-block-drive",
+      "kolumnen_codes": [
+        0,
+        2,
+        0,
+        3
+      ],
+      "evidence": 3,
+      "erfolge": 3
+    },
+    "SPRUNG->SPANNUNG->STOP": {
+      "anker_tag": "alert-notice-move-ask",
+      "kolumnen_codes": [
+        3,
+        2,
+        3,
+        2
+      ],
+      "evidence": 8,
+      "erfolge": 4
+    },
+    "SPRINT+SPRUNG->SPRINT+SPRUNG": {
+      "anker_tag": "alert-still-block-drive",
+      "kolumnen_codes": [
+        3,
+        1,
+        0,
+        3
+      ],
+      "evidence": 7,
+      "erfolge": 14
+    },
+    "SPRINT+SPRUNG->SPANNUNG->LAUF": {
+      "anker_tag": "near-tone-fast-act",
+      "kolumnen_codes": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "evidence": 1,
+      "erfolge": 8
+    }
+  }
+}

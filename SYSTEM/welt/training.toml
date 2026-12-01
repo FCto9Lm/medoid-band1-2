@@ -1,0 +1,35 @@
+# ==============================================================================
+# MEDOID BAND 2 - TRAININGS- & SPIELREGELN (TRAINING.TOML)
+# ==============================================================================
+# Hier stellst du ein, unter welchen Bedingungen Medoid trainiert.
+# Tipp fuer Einsteiger:
+#   - Zum ersten Kennenlernen der Level: gegner_aktiv = false, unendlich_zeit = true
+#   - Fuer echtes Meister-Training:      gegner_aktiv = true,  unendlich_zeit = false
+# ==============================================================================
+
+[training]
+# Sollen Gegner (Gumbas, Koopas, Piranha-Pflanzen) im Level auftauchen?
+# - true  = Echte Spielwelt mit Gegnern (Medoid muss ausweichen oder draufspringen)
+# - false = Friedliche Welt ohne Gegner (ideal, um zuerst Spruenge & Rohre zu ueben)
+gegner_aktiv = true
+
+# Mit welcher Gestalt startet Mario in jedes Leben?
+# - "small"    = Kleiner Mario (Standard)
+# - "tall"     = Grosser Super-Mario (kann Ziegelbloecke von unten zerschlagen)
+# - "fireball" = Feuer-Mario (weiss-roter Anzug, kann mit SPANNUNG/B Feuerbaelle schiessen)
+start_status = "small"
+
+# Laeuft der Level-Timer (400 Sekunden) ab oder hat Medoid unendlich viel Zeit?
+# - false = Echte Spielzeit (wenn die Zeit ablaeuft, stirbt Mario)
+# - true  = Kein Zeitdruck (Medoid kann in Ruhe tueteln und Wege suchen)
+unendlich_zeit = false
+
+# Soll Mario dauerhaft klein bleiben, selbst wenn er einen Super-Pilz einsammelt?
+# - true  = Mario bleibt immer klein (hilft beim Training enger Passagen)
+# - false = Mario darf durch Pilze und Feuerblumen ganz normal wachsen
+nur_klein = false
+
+# Soll zu starkes Dauerhuepfen ohne Laufen dazwischen zum Erschoepfungstod fuehren?
+# - false = Ausgeschaltet (Mario darf beliebig oft hintereinander springen)
+# - true  = Eingeschaltet (erzieht ihn weg vom sinnlosen Dauerhuepfen)
+erschoepfung_tod = false

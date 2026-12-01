@@ -1,0 +1,137 @@
+{
+  "woerter": {
+    "drive": {
+      "kolumne": 3,
+      "code": 0,
+      "evidence": -34
+    },
+    "alarm": {
+      "kolumne": 1,
+      "code": 0,
+      "evidence": -6
+    },
+    "move": {
+      "kolumne": 2,
+      "code": 0,
+      "evidence": -34
+    },
+    "curiosity": {
+      "kolumne": 3,
+      "code": 0,
+      "evidence": -5
+    },
+    "quiet": {
+      "kolumne": 1,
+      "code": 0,
+      "evidence": -34
+    },
+    "act": {
+      "kolumne": 3,
+      "code": 0,
+      "evidence": -34
+    },
+    "check": {
+      "kolumne": 2,
+      "code": 0,
+      "evidence": -1
+    },
+    "ask": {
+      "kolumne": 3,
+      "code": 0,
+      "evidence": -6
+    },
+    "risk": {
+      "kolumne": 0,
+      "code": 0,
+      "evidence": -3
+    },
+    "danger": {
+      "kolumne": 0,
+      "code": 0,
+      "evidence": -6
+    },
+    "wait": {
+      "kolumne": 2,
+      "code": 0,
+      "evidence": -3
+    },
+    "clear": {
+      "kolumne": 0,
+      "code": 0,
+      "evidence": -1
+    },
+    "stop": {
+      "kolumne": 2,
+      "code": 0,
+      "evidence": -7
+    },
+    "safe": {
+      "kolumne": 0,
+      "code": 0,
+      "evidence": -3
+    },
+    "focus": {
+      "kolumne": 0,
+      "code": 0,
+      "evidence": -34
+    },
+    "alert": {
+      "kolumne": 0,
+      "code": 0,
+      "evidence": 2
+    },
+    "warning": {
+      "kolumne": 3,
+      "code": 0,
+      "evidence": -2
+    },
+    "careful": {
+      "kolumne": 3,
+      "code": 0,
+      "evidence": -1
+    },
+    "fast": {
+      "kolumne": 2,
+      "code": 0,
+      "evidence": -34
+    },
+    "look": {
+      "kolumne": 0,
+      "code": 0,
+      "evidence": -34
+    },
+    "block": {
+      "kolumne": 2,
+      "code": 0,
+      "evidence": -10
+    },
+    "notice": {
+      "kolumne": 1,
+      "code": 0,
+      "evidence": 4
+    },
+    "still": {
+      "kolumne": 1,
+      "code": 0,
+      "evidence": -34
+    },
+    "noise": {
+      "kolumne": 1,
+      "code": 0,
+      "evidence": -3
+    }
+  },
+  "ketten": {
+    "SPANNUNG->LAUF+SPRUNG": {
+      "anker_tag": "alert-notice-fast-drive",
+      "kolumnen_codes": [
+        3,
+        2,
+        3,
+        3
+      ],
+      "evidence": 2,
+      "erfolge": 1
+    }
+  }
+}

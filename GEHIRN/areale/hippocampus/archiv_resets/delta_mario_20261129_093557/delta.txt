@@ -1,0 +1,408 @@
+portal-durchgang -> M01
+portal-durchgang -> M08
+flow-lauf -> M01
+flow-lauf -> M09
+portal-durchgang -> M1A
+portal-durchgang -> M0D
+ueberwunden[@portal | M02 -> M01 -> M05 -> M03] -> M02
+ueberwunden[@portal | M09 -> M18 -> M16 -> M0D] -> M09
+portal-durchgang -> M16
+portal-durchgang -> M09
+portal-durchgang -> M1A
+portal-durchgang -> M09
+portal-durchgang -> M06
+portal-durchgang -> M11
+chain [SPANNUNG->LAUF] -> M01
+ueberwunden[@portal | M1E -> M15 -> M11 -> M0B] -> M1E
+chain [SPANNUNG->LAUF] -> M01
+ueberwunden[@portal | M0E -> M10 -> M07 -> M1C] -> M0E
+portal-durchgang -> M12
+portal-durchgang -> M09
+ueberwunden[@portal | M03 -> M0D -> M04 -> M01] -> M03
+portal-durchgang -> M16
+portal-durchgang -> M16
+portal-durchgang -> M01
+portal-durchgang -> M11
+portal-durchgang -> M12
+portal-durchgang -> M15
+portal-durchgang -> M11
+chain [SPANNUNG->STOP] -> M00
+ueberwunden[@portal | M17 -> M18 -> M05 -> M01] -> M17
+ueberwunden[@portal | M1D -> M0D -> M1C -> M01] -> M1D
+portal-durchgang -> M16
+portal-durchgang -> M09
+ueberwunden[@portal | M0F -> M04 -> M0E -> M01] -> M0F
+portal-durchgang -> M08
+portal-durchgang -> M11
+chain [SPANNUNG->DUCKEN] -> M08
+ueberwunden[@portal | M02 -> M09 -> M15 -> M01] -> M02
+portal-durchgang -> M16
+cause -> M02
+ueberwunden[@portal | M0E -> M03 -> M14 -> M01] -> M0E
+ueberwunden[@portal | M1B -> M1C -> M14 -> M01] -> M1B
+portal-durchgang -> M16
+portal-durchgang -> M16
+portal-durchgang -> M16
+ueberwunden[@portal | M0E -> M03 -> M0D -> M01] -> M0E
+portal-durchgang -> M12
+portal-durchgang -> M12
+portal-durchgang -> M14
+portal-durchgang -> M09
+ueberwunden[@portal | M03 -> M0D -> M0F -> M1E] -> M03
+portal-durchgang -> M16
+portal-durchgang -> M09
+portal-durchgang -> M04
+portal-durchgang -> M09
+ueberwunden[@portal | M0F -> M1A -> M0E -> M01] -> M0F
+chain [LAUF->SPRUNG] -> M04
+cause -> M11
+chain [LAUF->SPRUNG] -> M04
+ueberwunden[@portal | M0F -> M04 -> M0E -> M01] -> M0F
+chain [LAUF->SPRUNG] -> M04
+cause -> M11
+chain [LAUF->SPRUNG] -> M04
+ueberwunden[@portal | M0D -> M1A -> M0F -> M01] -> M0D
+ueberwunden[@portal | M02 -> M09 -> M15 -> M01] -> M02
+chain [LAUF->SPRINT+SPRUNG] -> M15
+ueberwunden[@portal | M0F -> M1D -> M07 -> M01] -> M0F
+chain [LAUF->ZURUECK+SPRUNG] -> M06
+cause -> M11
+chain [LAUF->SPRINT+SPRUNG] -> M15
+ueberwunden[@portal | M01 -> M03 -> M0D -> M01] -> M01
+cause -> M15
+portal-durchgang -> M11
+cause -> M15
+portal-durchgang -> M06
+portal-durchgang -> M06
+portal-durchgang -> M0E
+portal-durchgang -> M06
+portal-durchgang -> M06
+chain [LAUF->SPRUNG->STOP] -> M00
+ueberwunden[@portal | M02 -> M0E -> M04 -> M01] -> M02
+chain [SPANNUNG->DUCKEN->LAUF+SPRUNG] -> M05
+ueberwunden[@portal | M0E -> M03 -> M0D -> M01] -> M0E
+ueberwunden[@portal | M0D -> M08 -> M05 -> M01] -> M0D
+ueberwunden[@portal | M16 -> M18 -> M1D -> M01] -> M16
+ueberwunden[@portal | M11 -> M01 -> M05 -> M01] -> M11
+ueberwunden[@portal | M0E -> M10 -> M0D -> M01] -> M0E
+chain [SPANNUNG->LAUF+SPRUNG] -> M05
+cause -> M11
+chain [LAUF->SPRINT+SPRUNG] -> M15
+cause -> M11
+chain [SPRUNG->DUCKEN] -> M08
+ueberwunden[@portal | M11 -> M15 -> M14 -> M01] -> M11
+chain [SPANNUNG->DUCKEN->SPRINT] -> M11
+ueberwunden[@portal | M07 -> M02 -> M1E -> M01] -> M07
+chain [SPANNUNG->DUCKEN->SPRINT] -> M11
+ueberwunden[@portal | M1D -> M14 -> M0F -> M01] -> M1D
+portal-durchgang -> M11
+portal-durchgang -> M16
+portal-durchgang -> M04
+portal-durchgang -> M16
+ueberwunden[@portal | M0C -> M19 -> M14 -> M01] -> M0C
+ueberwunden[@portal | M01 -> M11 -> M06 -> M01] -> M01
+ueberwunden[@portal | M01 -> M02 -> M0D -> M01] -> M01
+portal-durchgang -> M12
+portal-durchgang -> M16
+portal-durchgang -> M05
+chain [LAUF->DUCKEN->SPRINT+SPRUNG] -> M15
+ueberwunden[@portal | M05 -> M15 -> M08 -> M01] -> M05
+ueberwunden[@portal | M04 -> M11 -> M15 -> M01] -> M04
+chain [SPRUNG->DUCKEN] -> M08
+ueberwunden[@portal | M09 -> M05 -> M15 -> M01] -> M09
+chain [SPANNUNG->SPRINT->DUCKEN] -> M08
+cause -> M11
+portal-durchgang -> M12
+portal-durchgang -> M12
+ueberwunden[@portal | M1A -> M01 -> M15 -> M01] -> M1A
+ueberwunden[@portal | M01 -> M09 -> M15 -> M01] -> M01
+ueberwunden[@portal | M04 -> M01 -> M15 -> M01] -> M04
+portal-durchgang -> M11
+ueberwunden[@portal | M08 -> M15 -> M05 -> M01] -> M08
+ueberwunden[@portal | M02 -> M03 -> M0D -> M01] -> M02
+portal-durchgang -> M11
+portal-durchgang -> M08
+ueberwunden[@portal | M19 -> M0A -> M15 -> M01] -> M19
+ueberwunden[@portal | M11 -> M15 -> M11 -> M01] -> M11
+portal-durchgang -> M16
+portal-durchgang -> M08
+chain [SPANNUNG->DUCKEN->LAUF] -> M01
+cause -> M08
+chain [SPANNUNG->DUCKEN->ZURUECK] -> M02
+rohr-nah+box-oben+muenze-segen -> ziel:SPRINT [plan:SPANNUNG->DUCKEN->SPRINT] [M01 -> M16 -> M11] -> M01
+hurt danger -> M16
+portal-durchgang -> M16
+portal-durchgang -> M06
+portal-durchgang -> M09
+portal-durchgang -> M16
+portal-durchgang -> M08
+portal-durchgang -> M08
+ueberwunden[@portal | M02 -> M04 -> M11 -> M01] -> M02
+chain [SPANNUNG->SPRINT+SPRUNG->DUCKEN] -> M08
+ueberwunden[@portal | M1B -> M1D -> M07 -> M01] -> M1B
+chain [SPANNUNG->DUCKEN] -> M08
+chain [SPANNUNG->SPRINT+SPRUNG->DUCKEN] -> M08
+ueberwunden[@portal | M15 -> M11 -> M06 -> M01] -> M15
+ueberwunden[@portal | M09 -> M05 -> M04 -> M01] -> M09
+ueberwunden[@portal | M11 -> M15 -> M06 -> M01] -> M11
+ueberwunden[@portal | M0F -> M11 -> M0E -> M01] -> M0F
+ueberwunden[@portal | M05 -> M11 -> M06 -> M01] -> M05
+chain [LAUF->SPRINT] -> M11
+cause -> M06
+ueberwunden[@portal | M09 -> M01 -> M1E -> M01] -> M09
+chain [SPANNUNG->DUCKEN] -> M08
+ueberwunden[@portal | M03 -> M0D -> M0F -> M01] -> M03
+portal-durchgang -> M09
+portal-durchgang -> M15
+portal-durchgang -> M05
+portal-durchgang -> M11
+ueberwunden[@portal | M0D -> M1C -> M1E -> M01] -> M0D
+portal-durchgang -> M12
+ueberwunden[@portal | M08 -> M0E -> M05 -> M01] -> M08
+ueberwunden[@portal | M0A -> M01 -> M0F -> M01] -> M0A
+ueberwunden[@portal | M0F -> M11 -> M08 -> M01] -> M0F
+ueberwunden[@portal | M15 -> M03 -> M0D -> M01] -> M15
+portal-durchgang -> M05
+ueberwunden[@portal | M0A -> M09 -> M05 -> M01] -> M0A
+chain [SPANNUNG->DUCKEN->SPRUNG] -> M04
+ueberwunden[@portal | M01 -> M04 -> M0D -> M01] -> M01
+chain [SPANNUNG->ZURUECK+SPRUNG] -> M06
+cause -> M03
+chain [LAUF->SPRINT] -> M11
+cause -> M06
+portal-durchgang -> M19
+portal-durchgang -> M12
+ueberwunden[@portal | M01 -> M0F -> M16 -> M01] -> M01
+ueberwunden[@portal | M15 -> M05 -> M19 -> M01] -> M15
+portal-durchgang -> M01
+portal-durchgang -> M11
+ueberwunden[@portal | M11 -> M0D -> M0F -> M0B] -> M11
+portal-durchgang -> M15
+portal-durchgang -> M09
+ueberwunden[@portal | M0F -> M11 -> M0E -> M01] -> M0F
+chain [SPANNUNG->ZURUECK+SPRUNG] -> M06
+cause -> M06
+flow-lauf -> M01
+chain [SPANNUNG->DUCKEN] -> M08
+portal-durchgang -> M16
+portal-durchgang -> M05
+portal-durchgang -> M15
+portal-durchgang -> M04
+portal-durchgang -> M0C
+portal-durchgang -> M08
+portal-durchgang -> M15
+portal-durchgang -> M16
+ueberwunden[@portal | M0A -> M05 -> M15 -> M01] -> M0A
+ueberwunden[@portal | M0E -> M0F -> M04 -> M01] -> M0E
+ueberwunden[@portal | M11 -> M1D -> M0F -> M01] -> M11
+chain [LAUF->SPRINT] -> M11
+cause -> M05
+portal-durchgang -> M05
+ueberwunden[@portal | M11 -> M06 -> M04 -> M01] -> M11
+portal-durchgang -> M16
+chain [SPANNUNG->DUCKEN] -> M08
+portal-durchgang -> M08
+ueberwunden[@portal | M0E -> M02 -> M04 -> M01] -> M0E
+ueberwunden[@portal | M0D -> M0F -> M0E -> M01] -> M0D
+portal-durchgang -> M16
+portal-durchgang -> M05
+ueberwunden[@portal | M01 -> M15 -> M16 -> M01] -> M01
+ueberwunden[@portal | M03 -> M0D -> M1C -> M01] -> M03
+portal-durchgang -> M11
+portal-durchgang -> M15
+portal-durchgang -> M08
+portal-durchgang -> M12
+portal-durchgang -> M02
+ueberwunden[@portal | M0E -> M01 -> M08 -> M01] -> M0E
+portal-durchgang -> M16
+portal-durchgang -> M01
+ueberwunden[@portal | M11 -> M19 -> M16 -> M01] -> M11
+chain [SPANNUNG->DUCKEN->SPRINT] -> M11
+ueberwunden[@portal | M06 -> M16 -> M08 -> M01] -> M06
+ueberwunden[@portal | M01 -> M19 -> M05 -> M01] -> M01
+portal-durchgang -> M10
+portal-durchgang -> M14
+portal-durchgang -> M15
+portal-durchgang -> M16
+portal-durchgang -> M16
+portal-durchgang -> M0E
+portal-durchgang -> M04
+portal-durchgang -> M12
+portal-durchgang -> M16
+portal-durchgang -> M16
+portal-durchgang -> M02
+ueberwunden[@portal | M16 -> M09 -> M12 -> M01] -> M16
+chain [SPANNUNG->SPRINT+SPRUNG] -> M15
+ueberwunden[@portal | M06 -> M08 -> M11 -> M01] -> M06
+chain [SPANNUNG->SPRINT+SPRUNG] -> M15
+ueberwunden[@portal | M16 -> M09 -> M16 -> M01] -> M16
+chain [SPANNUNG->DUCKEN->SPRUNG] -> M04
+flow-lauf -> M01
+ueberwunden[@portal | M06 -> M0F -> M16 -> M01] -> M06
+portal-durchgang -> M01
+portal-durchgang -> M15
+portal-durchgang -> M0F
+portal-durchgang -> M11
+ueberwunden[@portal | M09 -> M08 -> M06 -> M01] -> M09
+portal-durchgang -> M16
+portal-durchgang -> M11
+ueberwunden[@portal | M15 -> M10 -> M16 -> M01] -> M15
+chain [LAUF+SPRUNG->DUCKEN] -> M08
+ueberwunden[@portal | M02 -> M11 -> M12 -> M04] -> M02
+ueberwunden[@portal | M0A -> M05 -> M0F -> M01] -> M0A
+portal-durchgang -> M06
+ueberwunden[@portal | M06 -> M05 -> M0F -> M01] -> M06
+portal-durchgang -> M0D
+ueberwunden[@portal | M0F -> M02 -> M15 -> M01] -> M0F
+portal-durchgang -> M11
+portal-durchgang -> M16
+ueberwunden[@portal | M05 -> M11 -> M16 -> M01] -> M05
+portal-durchgang -> M09
+portal-durchgang -> M18
+portal-durchgang -> M08
+chain [SPANNUNG->DUCKEN->ZURUECK] -> M02
+portal-durchgang -> M07
+ueberwunden[@portal | M04 -> M07 -> M16 -> M0B] -> M04
+ueberwunden[@portal | M08 -> M04 -> M08 -> M01] -> M08
+ueberwunden[@portal | M08 -> M05 -> M08 -> M04] -> M08
+ueberwunden[@portal | M0F -> M02 -> M0E -> M01] -> M0F
+chain [SPANNUNG->DUCKEN->SPRINT+SPRUNG] -> M15
+ueberwunden[@portal | M08 -> M01 -> M10 -> M02] -> M08
+portal-durchgang -> M08
+portal-durchgang -> M15
+ueberwunden[@portal | M05 -> M15 -> M11 -> M01] -> M05
+ueberwunden[@portal | M01 -> M03 -> M0D -> M01] -> M01
+portal-durchgang -> M01
+portal-durchgang -> M11
+portal-durchgang -> M10
+portal-durchgang -> M08
+portal-durchgang -> M10
+portal-durchgang -> M01
+ueberwunden[@portal | M0F -> M1E -> M15 -> M01] -> M0F
+ueberwunden[@portal | M16 -> M09 -> M16 -> M01] -> M16
+ueberwunden[@portal | M01 -> M05 -> M15 -> M01] -> M01
+portal-durchgang -> M02
+chain [SPANNUNG->SPRUNG->ZURUECK] -> M02
+ueberwunden[@portal | M04 -> M10 -> M05 -> M01] -> M04
+ueberwunden[@portal | M19 -> M05 -> M15 -> M04] -> M19
+ueberwunden[@portal | M03 -> M1A -> M0F -> M04] -> M03
+portal-durchgang -> M16
+portal-durchgang -> M10
+portal-durchgang -> M05
+portal-durchgang -> M01
+portal-durchgang -> M16
+portal-durchgang -> M10
+chain [LAUF->SPANNUNG->LAUF+SPRUNG] -> M05
+cause -> M11
+chain [LAUF->SPRINT] -> M11
+cause -> M0A
+portal-durchgang -> M16
+portal-durchgang -> M08
+ueberwunden[@portal | M02 -> M09 -> M16 -> M01] -> M02
+ueberwunden[@portal | M08 -> M06 -> M0F -> M01] -> M08
+portal-durchgang -> M16
+portal-durchgang -> M11
+portal-durchgang -> M15
+ueberwunden[@portal | M0F -> M0E -> M1C -> M01] -> M0F
+portal-durchgang -> M10
+portal-durchgang -> M19
+ueberwunden[@portal | M0F -> M1C -> M1E -> M01] -> M0F
+portal-durchgang -> M02
+portal-durchgang -> M02
+chain [LAUF->SPRUNG->STOP] -> M00
+cause -> M15
+ueberwunden[@portal | M0F -> M11 -> M0F -> M04] -> M0F
+portal-durchgang -> M01
+portal-durchgang -> M11
+ueberwunden[@portal | M1B -> M0A -> M1C -> M08] -> M1B
+ueberwunden[@portal | M0F -> M0E -> M0F -> M01] -> M0F
+portal-durchgang -> M16
+portal-durchgang -> M19
+ueberwunden[@portal | M0F -> M18 -> M15 -> M10] -> M0F
+portal-durchgang -> M16
+portal-durchgang -> M09
+portal-durchgang -> M19
+portal-durchgang -> M04
+ueberwunden[@portal | M12 -> M15 -> M1F -> M01] -> M12
+portal-durchgang -> M15
+ueberwunden[@portal | M15 -> M0F -> M15 -> M01] -> M15
+ueberwunden[@portal | M18 -> M04 -> M18 -> M01] -> M18
+portal-durchgang -> M12
+ueberwunden[@portal | M0A -> M05 -> M18 -> M01] -> M0A
+ueberwunden[@portal | M11 -> M03 -> M10 -> M02] -> M11
+ueberwunden[@portal | M16 -> M01 -> M16 -> M01] -> M16
+ueberwunden[@portal | M01 -> M04 -> M10 -> M08] -> M01
+portal-durchgang -> M15
+ueberwunden[@portal | M11 -> M04 -> M11 -> M01] -> M11
+portal-durchgang -> M15
+portal-durchgang -> M16
+portal-durchgang -> M02
+portal-durchgang -> M11
+portal-durchgang -> M11
+portal-durchgang -> M11
+chain [LAUF->SPRINT] -> M11
+ueberwunden[@portal | M0A -> M14 -> M1C -> M08] -> M0A
+portal-durchgang -> M05
+portal-durchgang -> M19
+portal-durchgang -> M04
+ueberwunden[@portal | M04 -> M19 -> M04 -> M01] -> M04
+ueberwunden[@portal | M02 -> M05 -> M02 -> M01] -> M02
+portal-durchgang -> M0A
+ueberwunden[@portal | M04 -> M01 -> M16 -> M01] -> M04
+portal-durchgang -> M15
+portal-durchgang -> M04
+ueberwunden[@portal | M02 -> M03 -> M0D -> M04] -> M02
+ueberwunden[@portal | M01 -> M02 -> M15 -> M04] -> M01
+portal-durchgang -> M16
+ueberwunden[@portal | M06 -> M19 -> M05 -> M01] -> M06
+portal-durchgang -> M15
+ueberwunden[@portal | M03 -> M0D -> M0F -> M01] -> M03
+chain [SPRUNG->SPANNUNG->SPRINT+ZURUECK] -> M12
+ueberwunden[@portal | M0E -> M03 -> M15 -> M01] -> M0E
+ueberwunden[@portal | M0E -> M05 -> M18 -> M01] -> M0E
+ueberwunden[@portal | M0A -> M0F -> M12 -> M01] -> M0A
+ueberwunden[@portal | M0A -> M0F -> M12 -> M01] -> M0A
+ueberwunden[@portal | M0F -> M07 -> M0A -> M01] -> M0F
+ueberwunden[@portal | M02 -> M04 -> M0D -> M01] -> M02
+portal-durchgang -> M15
+portal-durchgang -> M15
+ueberwunden[@portal | M12 -> M05 -> M15 -> M04] -> M12
+portal-durchgang -> M1E
+ueberwunden[@portal | M04 -> M02 -> M04 -> M01] -> M04
+portal-durchgang -> M08
+portal-durchgang -> M15
+chain [LAUF->SPRINT] -> M11
+cause -> M08
+chain [SPANNUNG->SPRINT+SPRUNG->DUCKEN] -> M08
+ueberwunden[@portal | M05 -> M18 -> M04 -> M01] -> M05
+portal-durchgang -> M18
+portal-durchgang -> M01
+portal-durchgang -> M0A
+portal-durchgang -> M02
+portal-durchgang -> M11
+portal-durchgang -> M18
+ueberwunden[@portal | M04 -> M16 -> M08 -> M01] -> M04
+portal-durchgang -> M16
+portal-durchgang -> M16
+chain [SPANNUNG->SPRINT+SPRUNG->DUCKEN] -> M08
+ueberwunden[@portal | M01 -> M05 -> M10 -> M01] -> M01
+ueberwunden[@portal | M05 -> M04 -> M06 -> M04] -> M05
+ueberwunden[@portal | M19 -> M05 -> M19 -> M04] -> M19
+ueberwunden[@portal | M05 -> M15 -> M04 -> M02] -> M05
+chain [SPRINT+SPRUNG->SPANNUNG->SPRINT+ZURUECK] -> M12
+cause -> M0A
+ueberwunden[@portal | M08 -> M09 -> M01 -> M02] -> M08
+ueberwunden[@portal | M0F -> M12 -> M0F -> M01] -> M0F
+ueberwunden[@portal | M0F -> M12 -> M0F -> M01] -> M0F
+chain [LAUF->SPRINT] -> M11
+cause -> M01
+ueberwunden[@portal | M05 -> M04 -> M01 -> M02] -> M05
+portal-durchgang -> M15
+ueberwunden[@portal | M02 -> M18 -> M02 -> M04] -> M02
+chain [LAUF->SPRUNG->STOP] -> M00
+cause -> M01
+ueberwunden[@portal | M08 -> M0A -> M05 -> M04] -> M08
+portal-durchgang -> M16
+chain [SPANNUNG->LAUF+SPRUNG] -> M05
+chain [SPRINT+SPRUNG->DUCKEN->SPRINT] -> M11
+ueberwunden[@portal | M05 -> M08 -> M16 -> M01] -> M05

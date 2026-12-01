@@ -1,0 +1,221 @@
+[
+  {
+    "woerter": {},
+    "ketten": {}
+  },
+  {
+    "woerter": {
+      "still": {
+        "kolumne": 1,
+        "code": 0,
+        "evidence": -34
+      },
+      "focus": {
+        "kolumne": 0,
+        "code": 0,
+        "evidence": -34
+      },
+      "block": {
+        "kolumne": 2,
+        "code": 0,
+        "evidence": -8
+      },
+      "ask": {
+        "kolumne": 3,
+        "code": 0,
+        "evidence": -6
+      },
+      "act": {
+        "kolumne": 3,
+        "code": 0,
+        "evidence": -34
+      },
+      "stop": {
+        "kolumne": 2,
+        "code": 0,
+        "evidence": -10
+      },
+      "drive": {
+        "kolumne": 3,
+        "code": 0,
+        "evidence": -34
+      },
+      "look": {
+        "kolumne": 0,
+        "code": 0,
+        "evidence": -34
+      },
+      "fast": {
+        "kolumne": 2,
+        "code": 0,
+        "evidence": -34
+      },
+      "alarm": {
+        "kolumne": 1,
+        "code": 0,
+        "evidence": -6
+      },
+      "move": {
+        "kolumne": 2,
+        "code": 0,
+        "evidence": -34
+      },
+      "curiosity": {
+        "kolumne": 3,
+        "code": 0,
+        "evidence": -4
+      },
+      "quiet": {
+        "kolumne": 1,
+        "code": 0,
+        "evidence": -34
+      },
+      "danger": {
+        "kolumne": 0,
+        "code": 0,
+        "evidence": -6
+      }
+    },
+    "ketten": {}
+  },
+  {
+    "woerter": {
+      "focus": {
+        "kolumne": 0,
+        "code": 0,
+        "evidence": -34
+      },
+      "drive": {
+        "kolumne": 3,
+        "code": 0,
+        "evidence": -34
+      },
+      "look": {
+        "kolumne": 0,
+        "code": 0,
+        "evidence": -34
+      },
+      "fast": {
+        "kolumne": 2,
+        "code": 0,
+        "evidence": -34
+      },
+      "danger": {
+        "kolumne": 0,
+        "code": 0,
+        "evidence": -6
+      },
+      "stop": {
+        "kolumne": 2,
+        "code": 0,
+        "evidence": -2
+      },
+      "still": {
+        "kolumne": 1,
+        "code": 0,
+        "evidence": -34
+      },
+      "act": {
+        "kolumne": 3,
+        "code": 0,
+        "evidence": -34
+      },
+      "warning": {
+        "kolumne": 3,
+        "code": 0,
+        "evidence": -2
+      },
+      "alarm": {
+        "kolumne": 1,
+        "code": 0,
+        "evidence": -6
+      },
+      "quiet": {
+        "kolumne": 1,
+        "code": 0,
+        "evidence": -34
+      },
+      "move": {
+        "kolumne": 2,
+        "code": 0,
+        "evidence": -34
+      },
+      "ask": {
+        "kolumne": 3,
+        "code": 0,
+        "evidence": -8
+      },
+      "notice": {
+        "kolumne": 1,
+        "code": 0,
+        "evidence": -2
+      },
+      "risk": {
+        "kolumne": 0,
+        "code": 0,
+        "evidence": -2
+      },
+      "curiosity": {
+        "kolumne": 3,
+        "code": 0,
+        "evidence": -6
+      },
+      "noise": {
+        "kolumne": 1,
+        "code": 0,
+        "evidence": -2
+      },
+      "block": {
+        "kolumne": 2,
+        "code": 0,
+        "evidence": -2
+      }
+    },
+    "ketten": {}
+  },
+  {
+    "woerter": {
+      "clear": {
+        "kolumne": 0,
+        "code": 0,
+        "evidence": 2
+      },
+      "fast": {
+        "kolumne": 2,
+        "code": 0,
+        "evidence": -4
+      },
+      "drive": {
+        "kolumne": 3,
+        "code": 0,
+        "evidence": 0
+      },
+      "still": {
+        "kolumne": 1,
+        "code": 0,
+        "evidence": -4
+      },
+      "focus": {
+        "kolumne": 0,
+        "code": 0,
+        "evidence": -4
+      },
+      "notice": {
+        "kolumne": 1,
+        "code": 0,
+        "evidence": 2
+      },
+      "move": {
+        "kolumne": 2,
+        "code": 0,
+        "evidence": 2
+      },
+      "ask": {
+        "kolumne": 3,
+        "code": 0,
+        "evidence": -2
+      }
+    },
+    "ketten": {}
+  }
+]

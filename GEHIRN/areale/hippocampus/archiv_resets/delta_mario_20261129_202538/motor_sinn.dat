@@ -1,0 +1,17 @@
+basis=-2,0,0,0,0
+klon=0005000000010001:0008000000020001:0080000000000000:1f831f8003800180|-1,-1,0,0,0|717|105,105,100,95|9|4,5,0,13
+klon=1dcd0ccc1fdd0ecc:ffffffffffffffff:1dfd0ccc1ddd0ccc:1f831f801dcd0ccc|0,0,0,0,0|71|114,124,98,87|0|4,4,0,4
+klon=ffffffff0eef0eef:ffffffffffffffff:0ee00ee00ee00ee0:1f831f800ec00ec0|-3,0,0,0,-5|875|123,106,103,90|0|4,4,0,4
+klon=ffffffffffffffff:ffffffffffffffff:000e000000000000:038300c000100009|5,2,5,0,4|2117|115,100,99,88|152|4,4,0,91
+klon=4eee0eee0eee0eee:1f881f803ece0ecf:0eee0eee0eee0eee:1f831f800ece0ece|-8,-8,-8,-8,-8|64|106,116,115,79|0|4,4,0,4
+klon=ffffffffffffffff:ffffffffffffffff:0efe0ebe0eee00ee:1f830e800eee0e8e|-1,0,0,0,-6|343|99,109,108,97|0|4,4,0,4
+klon=4efe0eee0eee00ee:1f887ffe7ffe6ecf:0430046000000000:0000040004000400|-1,-8,-8,-8,-6|94|118,103,102,91|0|4,4,0,4
+klon=0eee0eee0eee0eee:ffffffffffffffff:0420044004400040:00000f000e000400|-6,-1,-3,0,0|101|102,112,111,100|0|4,4,0,4
+klon=0ede0eee0eee00ee:1f880e800efe0eff:0ece0eee0eee00ee:1f830e800efe0efe|-8,-8,-8,-8,-8|22|106,116,115,79|0|4,4,0,4
+klon=2eee0eee0fee01ee:ffffffffffffffff:0e800e800e800000:1f830e800e800e80|-8,-8,-7,-8,-8|262|106,116,115,79|0|4,4,0,4
+klon=ffffffff1ddd1ddd:ffffffffffffffff:1ddd1ddc1ddd1ddc:1f831f801dc01dcc|-4,0,0,0,0|279|114,124,98,87|0|4,4,0,4
+klon=ffffffff0ddc04cc:ffffffffffffffff:1dc10cc00dd000c0:1f830c801dd10cc0|0,0,0,0,-2|182|97,107,106,95|0|4,4,0,4
+klon=ffffffff0ccc1ddd:ffffffffffffffff:0cf01df90cc01dd1:1f833f830cc01dc1|0,0,0,0,0|27|109,119,93,82|0|4,4,0,4
+klon=ffffffff00800080:ffffffffffffffff:0000000000000000:0000000000000000|-6,-4,-3,-3,0|138|97,107,106,95|0|4,4,0,4
+klon=0eee0eee0eef00ef:ffffffffffffffff:0eee0eee0eee00ee:1f830e800ece0ece|-2,0,0,0,0|2693|112,96,95,95|0|4,4,0,4
+klon=ffffffffffffffff:ffffffffffffffff:2036600020002000:000300000002601f|10,0,8,4,10|1269|117,102,101,90|130|4,125,0,0

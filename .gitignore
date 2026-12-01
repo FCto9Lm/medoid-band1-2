@@ -1,0 +1,8 @@
+/target/
+/GEHIRN/target/
+.venv/
+__pycache__/
+*.pyc
+/SYSTEM/welt/logs/
+/SYSTEM/welt/aufnahmen/
+.DS_Store

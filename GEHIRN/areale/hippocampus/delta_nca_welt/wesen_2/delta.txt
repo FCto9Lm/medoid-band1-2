@@ -1,0 +1,6 @@
+cause -> M05
+cause -> M12
+cause -> M1B
+alert-notice-stop-act [M11 -> M1B -> M09] -> M0A
+focus-notice-stop-drive [M0A] -> M0A
+hurt danger -> M15

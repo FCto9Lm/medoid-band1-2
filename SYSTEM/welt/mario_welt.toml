@@ -1,0 +1,61 @@
+# ==============================================================================
+# MEDOID BAND 2 - AUSSENWELT- & SEH-KONFIGURATION (MARIO_WELT)
+# ==============================================================================
+#
+# VERFUEGBARE LEVEL-MODI (alle 32 Stages von Super Mario Bros. NES sind enthalten):
+#
+# 1. Zufalls-Welten (Anti-Langeweile-Training ueber alle 32 Level):
+#    level = "SuperMarioBrosRandomStages-v0"
+#    -> Waehlt nach jedem Tod oder Level-Abschluss automatisch eine zufaellige
+#       Stage aus allen 8 Welten (1-1 bis 8-4: Oberwelt, Unterwelt, Wasser,
+#       Bruecken, Nacht-Level und Bowser-Burgen).
+#
+# 2. Komplette Kampagne (chronologisch von Welt 1-1 bis 8-4):
+#    level = "SuperMarioBros-v0"
+#    -> Startet bei 1-1 und laeuft der Reihe nach durch alle 32 Level.
+#
+# 3. Gezieltes Einzel-Level-Training ("SuperMarioBros-<WELT>-<STAGE>-v0"):
+#    - Welt 1 (Einstieg):    "SuperMarioBros-1-1-v0" .. "SuperMarioBros-1-4-v0"
+#    - Welt 2 (Wueste/See):  "SuperMarioBros-2-1-v0" .. "SuperMarioBros-2-4-v0"
+#    - Welt 3 (Nacht/Himmel):"SuperMarioBros-3-1-v0" .. "SuperMarioBros-3-4-v0"
+#    - Welt 4 (Lakitu/Wald): "SuperMarioBros-4-1-v0" .. "SuperMarioBros-4-4-v0"
+#    - Welt 5 (Kanonen):     "SuperMarioBros-5-1-v0" .. "SuperMarioBros-5-4-v0"
+#    - Welt 6 (Eis/Nacht):   "SuperMarioBros-6-1-v0" .. "SuperMarioBros-6-4-v0"
+#    - Welt 7 (Rohr-Labyrinth):"SuperMarioBros-7-1-v0" .. "SuperMarioBros-7-4-v0"
+#    - Welt 8 (Finale):      "SuperMarioBros-8-1-v0" .. "SuperMarioBros-8-4-v0"
+#
+# 4. Grafik-/Qualitaets-Varianten am Ende des Level-Namens:
+#    - "-v0" = Original NES-Grafik (empfohlen fuer Medoids Retina!)
+#    - "-v1" = Reduzierter Hintergrund (Wolken/Buesche entfernt)
+#    - "-v2" = Minimale Block-Grafik
+#    - "-v3" = Einfarbige Rechteck-Silhouetten
+# ==============================================================================
+
+[welt]
+# Aktives Level oder Zufalls-Modus (siehe Liste oben):
+level = "SuperMarioBros-5-1-v0"
+
+# Unix-Domain-Socket fuer die 30-Hz-Echtzeit-Kommunikation zwischen Python und Rust:
+socket_pfad = "/tmp/medoid_mario.sock"
+
+# Bildrate des Beobachtungsfensters:
+# - 15 = Angenehme Zeitlupe zum Live-Beobachten
+# - 30 = Echtzeit-Synchronisation zum 30-Hz-Gehirntakt
+# - 60 = Volle originale NES-Geschwindigkeit
+gui_fps = 15
+
+# NES-Controller-Physik (Hardware-Refraktaerzeit, kein Gehirn-Eingriff):
+# - max_halte_frames: Nach ~26 Frames (60 Hz) ist der NES-Sprungbogen physisch beendet.
+# - pause_frames:     Das NES erfordert mind. 1 Frame Loslassen von Taste A,
+#                     damit nach der Landung ein neuer Sprungimpuls erkannt wird.
+max_halte_frames = 26
+pause_frames = 1
+
+[retina]
+# Schwellenwerte der 4-Kanal-Retina (Vorverarbeitung vor dem Thalamus):
+kanten_min = 40             # Ab welcher Gradientenstaerke eine Wand/Roehre (Wert 5) gezeichnet wird
+motion_min = 12             # Ab welcher Kamera-kompensierten Bewegung ein Gegner (Wert 8) feuert
+lokal_kontrast_min = 58     # Center-Surround-Kontrastschwelle (trennt gruene Kroete vom Hintergrund)
+lokal_anteil_min = 0.06     # Mindestanteil kontrastreicher Pixel pro 8px-Spalte fuer Gegner-Alarm
+boden_kanten_min = 0.08     # Unter diesem Kantenanteil unter dem Fuss -> Abgrund-Alarm (-6)
+boden_luft_max = 0.35       # Ueber diesem Himmel-/Schwarz-Anteil unter dem Fuss -> Abgrund-Alarm (-6)
