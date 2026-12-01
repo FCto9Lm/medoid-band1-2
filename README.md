@@ -8,7 +8,7 @@ Ein zustandsbasiertes, neuromorphes Gehirnmodell in **Rust**
 
 ## Zell- & Areal-Architektur
 
-```text
+
   [ SPIELWELT (Mario 32 Stages  OR  Bio-NCA & SNN 32 Welten) ]
          │                                               ▲
          ▼  5.208 Bytes / Takt (30 Hz Binär-IPC)         │  208 Bytes / Takt
