@@ -37,6 +37,11 @@ Zustandsbasiertes, neuromorphes Gehirnmodell in **Rust** (`no_std`-kompatibler K
 1. **Super Mario Bros. Organismus (`./SYSTEM/welt/start_mario_medoid.sh`)** — 32 Stages inkl. `--mp4`-Videoaufnahme.
 2. **Reine Bio-NCA & SNN Symbiose-Welt (`./SYSTEM/welt/start_nca_mario.sh`)** — 100 % lizenzfreie 32-Welten-Simulation (`1-1` bis `8-4`) mit 4-Band-Gedanken-Hologramm (`1.024 Bit`).
 
+
+## Live-Demo (Medoid in Super Mario Bros. — 32 Random Stages)
+
+https://github.com/FCto9Lm/medoid-band1-2/raw/main/demo.mp4
+
 ## Schnellstart
 ```bash
 python3 -m venv .venv && source .venv/bin/activate
