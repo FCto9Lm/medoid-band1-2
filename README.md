@@ -1,6 +1,10 @@
+
+
 # Medoid NCA — 2×(32×32) Zellautomaten-Gehirn & Bio-NCA Symbiose-Welt
 
-Ein zustandsbasiertes, neuromorphes Gehirnmodell in **Rust** (`no_std`-kompatibler Kern) mit **Null-JSON-Binär-IPC** (`5.208 B -> 208 B` bei 30 Hz) und zwei vollständig getrennten Welten.
+Ein zustandsbasiertes, neuromorphes Gehirnmodell in **Rust** 
+(`no_std`-kompatibler Kern) mit **Null-JSON-Binär-IPC** 
+(`5.208 B -> 208 B` bei 30 Hz) und zwei vollständig getrennten Welten.
 
 ## Zell- & Areal-Architektur
 
@@ -33,9 +37,13 @@ Ein zustandsbasiertes, neuromorphes Gehirnmodell in **Rust** (`no_std`-kompatibl
 cat << 'EOF' > ~/Schreibtisch/DAS_PROJEKT/Medoid/README.md
 # Medoid NCA — 2×(32×32) Zellautomaten-Gehirn & Bio-NCA Symbiose-Welt
 
-Zustandsbasiertes, neuromorphes Gehirnmodell in **Rust** (`no_std`-kompatibler Kern) mit **Null-JSON-Binär-IPC** (`5.208 B -> 208 B` bei 30 Hz) und zwei getrennten Welten:
-1. **Super Mario Bros. Organismus (`./SYSTEM/welt/start_mario_medoid.sh`)** — 32 Stages inkl. `--mp4`-Videoaufnahme.
-2. **Reine Bio-NCA & SNN Symbiose-Welt (`./SYSTEM/welt/start_nca_mario.sh`)** — 100 % lizenzfreie 32-Welten-Simulation (`1-1` bis `8-4`) mit 4-Band-Gedanken-Hologramm (`1.024 Bit`).
+Zustandsbasiertes, neuromorphes Gehirnmodell in **Rust** (`no_std`-kompatibler Kern)
+mit **Null-JSON-Binär-IPC** (`5.208 B -> 208 B` bei 30 Hz) und zwei getrennten Welten:
+1. **Super Mario Bros. Organismus (`./SYSTEM/welt/start_mario_medoid.sh`)
+** — 32 Stages inkl. `--mp4`-Videoaufnahme.
+2. **Reine Bio-NCA & SNN Symbiose-Welt (`./SYSTEM/welt/start_nca_mario.sh`)
+** — 100 % lizenzfreie 32-Welten-Simulation (`1-1` bis `8-4`)
+mit 4-Band-Gedanken-Hologramm (`1.024 Bit`).
 
 
 ## Live-Demo (Medoid in Super Mario Bros. — 32 Random Stages)
