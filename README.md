@@ -34,7 +34,7 @@ Ein zustandsbasiertes, neuromorphes Gehirnmodell in **Rust**
   │ 6. MOTORISCHER KORTEX (2 × 32 × 32 = 2.048 Kern-Zellen + 32 Forth-Klone) │
   └──────────────────────────────────────────────────────────────────────────┘
 
-cat << 'EOF' > ~/Schreibtisch/DAS_PROJEKT/Medoid/README.md
+
 # Medoid NCA — 2×(32×32) Zellautomaten-Gehirn & Bio-NCA Symbiose-Welt
 
 Zustandsbasiertes, neuromorphes Gehirnmodell in **Rust** (`no_std`-kompatibler Kern)
