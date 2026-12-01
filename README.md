@@ -55,4 +55,3 @@ https://github.com/FCto9Lm/medoid-band1-2/raw/main/demo.mp4
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 ./SYSTEM/welt/start_mario_medoid.sh
-./SYSTEM/welt/start_nca_mario.sh
